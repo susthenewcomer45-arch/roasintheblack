@@ -80,7 +80,6 @@ export default function RootLayout({
             <nav className="flex items-center gap-3 sm:gap-5 text-sm text-muted shrink-0">
               <Link href="/" className="hover:text-ink">Converter</Link>
               <Link href="/guides" className="hover:text-ink">Guides</Link>
-              <Link href="/blog" className="hover:text-ink">Articles</Link>
               <Link href="/faq" className="hover:text-ink">FAQ</Link>
             </nav>
           </div>

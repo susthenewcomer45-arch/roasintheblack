@@ -57,6 +57,11 @@ export default function PrivacyPolicyPage() {
           third party services named above. California and EU or EEA residents can opt out of personalized
           advertising through the Google Ads Settings link above.
         </p>
+        <p>
+          Visitors from the EEA and the UK are shown a consent message for ads, and they can change or withdraw
+          their consent at any time. They also have rights under the GDPR, including the right to complain to
+          their local data protection authority.
+        </p>
 
         <h2>Contact</h2>
         <p>

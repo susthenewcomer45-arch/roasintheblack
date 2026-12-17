@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       ...legacyRedirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 as const })),
+      { source: "/privacy", destination: "/privacy-policy", statusCode: 301 as const },
       { source: "/benchmarks", destination: "/", statusCode: 301 as const },
       { source: "/benchmarks/:path*", destination: "/", statusCode: 301 as const },
     ];

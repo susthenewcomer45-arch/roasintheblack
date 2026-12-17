@@ -56,7 +56,7 @@ export default function Converter() {
   }, []);
 
   return (
-    <div className="roas-app" id="roas-app" ref={ref}>
+    <div className="roas-app google-adsense-content-exclude" id="roas-app" ref={ref}>
       <header className="top no-print">
         <div className="wrap bar">
           {/* Visually hidden, so the page keeps one h1 without repeating the logo text on screen. */}
@@ -79,6 +79,11 @@ export default function Converter() {
           <strong id="pvt" data-i18n="privacyBadge">{en.privacyBadge}</strong>
           <p data-i18n="privacy">{en.privacy}</p>
         </section>
+        <p className="ads-note no-print">
+          <span data-i18n="adsNote">{en.adsNote}</span>{" "}
+          <a href="/privacy-policy" data-i18n="adsNoteLink">{en.adsNoteLink}</a><span data-i18n="adsNoteEnd">{en.adsNoteEnd}</span>{" "}
+          <span data-i18n="adsNoteCsv">{en.adsNoteCsv}</span>
+        </p>
 
         <section className="upload no-print">
           <div id="dropzone" className="dropzone">
