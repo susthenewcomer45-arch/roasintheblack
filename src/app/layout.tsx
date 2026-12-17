@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
+import Image from "next/image";
 import "./globals.css";
 import { generateWebSiteSchema } from "@/lib/schema";
 import { SITE_URL, SITE_NAME, SITE_FULL_NAME, SITE_DESCRIPTION } from "@/lib/site";
@@ -65,12 +66,18 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col bg-paper text-ink">
         <header className="no-print border-b border-line bg-white">
-          <div className="max-w-[1120px] mx-auto px-5 py-3 flex items-center justify-between gap-4">
-            <Link href="/" className="flex items-baseline gap-2">
-              <span className="text-accent font-bold text-xl tracking-wider">{SITE_NAME}</span>
-              <span className="text-muted text-sm hidden sm:inline">{SITE_FULL_NAME}</span>
+          <div className="max-w-[1120px] mx-auto px-5 py-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+            <Link href="/" className="flex items-center shrink-0" aria-label={`${SITE_NAME}, ${SITE_FULL_NAME}, home`}>
+              <Image
+                src="/images/roas-lockup.png"
+                alt={`${SITE_NAME}, ${SITE_FULL_NAME}`}
+                width={1443}
+                height={524}
+                priority
+                className="h-16 sm:h-[4.5rem] w-auto max-w-none shrink-0"
+              />
             </Link>
-            <nav className="flex items-center gap-5 text-sm text-muted">
+            <nav className="flex items-center gap-3 sm:gap-5 text-sm text-muted shrink-0">
               <Link href="/" className="hover:text-ink">Converter</Link>
               <Link href="/guides" className="hover:text-ink">Guides</Link>
               <Link href="/blog" className="hover:text-ink">Articles</Link>
