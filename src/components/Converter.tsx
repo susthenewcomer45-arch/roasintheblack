@@ -59,10 +59,6 @@ export default function Converter() {
     <div className="roas-app" id="roas-app" ref={ref}>
       <header className="top no-print">
         <div className="wrap bar">
-          <div>
-            <h1>{en.title}</h1>
-            <p className="subtitle" data-i18n="subtitle">{en.subtitle}</p>
-          </div>
           <label className="lang">
             <span data-i18n="langLabel">{en.langLabel}</span>{" "}
             <select id="langSel" aria-label="Language" defaultValue="en">
