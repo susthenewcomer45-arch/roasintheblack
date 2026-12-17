@@ -59,6 +59,8 @@ export default function Converter() {
     <div className="roas-app" id="roas-app" ref={ref}>
       <header className="top no-print">
         <div className="wrap bar">
+          {/* Visually hidden, so the page keeps one h1 without repeating the logo text on screen. */}
+          <h1 className="sr-only-heading">ROAS: Free Airbnb Earnings CSV Converter and Owner Statements</h1>
           <label className="lang">
             <span data-i18n="langLabel">{en.langLabel}</span>{" "}
             <select id="langSel" aria-label="Language" defaultValue="en">
