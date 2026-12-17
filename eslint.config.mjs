@@ -12,7 +12,14 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Converter browser scripts (plain ES5, tested by tests/converter/test.js)
+    "public/roas/**",
   ]),
+  // Node CommonJS scripts and tests
+  {
+    files: ["scripts/**/*.js", "tests/**/*.js"],
+    rules: { "@typescript-eslint/no-require-imports": "off" },
+  },
 ]);
 
 export default eslintConfig;

@@ -1,0 +1,394 @@
+[
+  {
+    "from": "/blog/1-what-is-roas-and-why-does-it-matter-for-your-business",
+    "to": "/"
+  },
+  {
+    "from": "/blog/10-how-to-use-roas-to-make-smarter-bidding-decisions",
+    "to": "/"
+  },
+  {
+    "from": "/blog/11-google-ads-roas-what-to-expect-and-how-to-improve-it",
+    "to": "/"
+  },
+  {
+    "from": "/blog/12-meta-ads-roas-benchmarks-and-tips-for-2026",
+    "to": "/"
+  },
+  {
+    "from": "/blog/13-tiktok-ads-roas-is-it-worth-it-for-your-business",
+    "to": "/"
+  },
+  {
+    "from": "/blog/14-how-to-compare-roas-across-different-ad-platforms",
+    "to": "/"
+  },
+  {
+    "from": "/blog/15-why-your-roas-looks-good-but-your-business-is-still-losing-money",
+    "to": "/"
+  },
+  {
+    "from": "/blog/16-what-is-target-roas-and-how-do-you-set-it",
+    "to": "/"
+  },
+  {
+    "from": "/blog/17-how-to-improve-your-roas-without-increasing-ad-spend",
+    "to": "/"
+  },
+  {
+    "from": "/blog/18-the-relationship-between-roas-and-customer-lifetime-value",
+    "to": "/"
+  },
+  {
+    "from": "/blog/19-how-seasonality-affects-your-roas-and-what-to-do-about-it",
+    "to": "/"
+  },
+  {
+    "from": "/blog/2-how-to-calculate-breakeven-roas-in-under-60-seconds",
+    "to": "/"
+  },
+  {
+    "from": "/blog/20-why-new-businesses-should-focus-on-breakeven-roas-first",
+    "to": "/"
+  },
+  {
+    "from": "/blog/21-ecommerce-roas-what-numbers-you-should-be-hitting",
+    "to": "/"
+  },
+  {
+    "from": "/blog/22-lead-generation-roas-how-to-measure-it-accurately",
+    "to": "/"
+  },
+  {
+    "from": "/blog/23-saas-roas-why-its-different-from-ecommerce",
+    "to": "/"
+  },
+  {
+    "from": "/blog/24-local-business-roas-what-to-expect-from-google-ads",
+    "to": "/"
+  },
+  {
+    "from": "/blog/25-dropshipping-roas-the-numbers-that-actually-matter",
+    "to": "/"
+  },
+  {
+    "from": "/blog/26-how-to-calculate-roas-for-amazon-advertising",
+    "to": "/"
+  },
+  {
+    "from": "/blog/27-restaurant-advertising-roas-what-works-in-2026",
+    "to": "/"
+  },
+  {
+    "from": "/blog/28-real-estate-roas-how-to-measure-paid-ad-performance",
+    "to": "/"
+  },
+  {
+    "from": "/blog/29-insurance-advertising-roas-industry-benchmarks",
+    "to": "/"
+  },
+  {
+    "from": "/blog/3-why-most-businesses-are-losing-money-on-ads-without-knowing-it",
+    "to": "/"
+  },
+  {
+    "from": "/blog/30-fitness-business-roas-what-to-expect-from-paid-ads",
+    "to": "/"
+  },
+  {
+    "from": "/blog/31-what-to-do-when-your-roas-drops-suddenly",
+    "to": "/"
+  },
+  {
+    "from": "/blog/32-how-to-diagnose-a-low-roas-and-fix-it-fast",
+    "to": "/"
+  },
+  {
+    "from": "/blog/33-why-your-roas-is-high-but-your-revenue-is-flat",
+    "to": "/"
+  },
+  {
+    "from": "/blog/34-how-attribution-models-affect-your-reported-roas",
+    "to": "/guides/airbnb-owner-statement"
+  },
+  {
+    "from": "/blog/35-why-blended-roas-gives-you-a-more-accurate-picture",
+    "to": "/"
+  },
+  {
+    "from": "/blog/36-how-to-present-roas-data-to-clients-and-stakeholders",
+    "to": "/guides/airbnb-owner-statement"
+  },
+  {
+    "from": "/blog/37-roas-reporting-the-metrics-that-actually-matter",
+    "to": "/guides/airbnb-owner-statement"
+  },
+  {
+    "from": "/blog/38-how-to-build-a-roas-dashboard-for-your-business",
+    "to": "/guides/airbnb-owner-statement"
+  },
+  {
+    "from": "/blog/39-why-you-should-track-roas-weekly-not-monthly",
+    "to": "/"
+  },
+  {
+    "from": "/blog/4-roas-vs-roi-whats-the-difference-and-which-should-you-track",
+    "to": "/"
+  },
+  {
+    "from": "/blog/40-how-to-forecast-ad-budget-using-roas-data",
+    "to": "/"
+  },
+  {
+    "from": "/blog/41-what-is-mer-and-how-does-it-relate-to-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/42-how-to-calculate-roas-for-influencer-marketing",
+    "to": "/"
+  },
+  {
+    "from": "/blog/43-email-marketing-roas-how-to-measure-it",
+    "to": "/"
+  },
+  {
+    "from": "/blog/44-affiliate-marketing-roas-what-good-performance-looks-like",
+    "to": "/"
+  },
+  {
+    "from": "/blog/45-how-to-improve-roas-with-better-landing-pages",
+    "to": "/"
+  },
+  {
+    "from": "/blog/46-how-ad-creative-affects-your-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/47-how-audience-targeting-impacts-your-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/48-the-role-of-retargeting-in-improving-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/49-how-to-use-ab-testing-to-improve-your-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/5-what-is-a-good-roas-industry-benchmarks-for-2026",
+    "to": "/"
+  },
+  {
+    "from": "/blog/50-why-breakeven-roas-is-the-most-important-number-in-your-business",
+    "to": "/"
+  },
+  {
+    "from": "/blog/6-how-to-set-a-realistic-roas-goal-for-your-ad-campaigns",
+    "to": "/"
+  },
+  {
+    "from": "/blog/7-the-breakeven-roas-formula-every-marketer-needs-to-know",
+    "to": "/"
+  },
+  {
+    "from": "/blog/8-how-profit-margins-affect-your-breakeven-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/9-why-scaling-ad-spend-without-knowing-your-roas-is-dangerous",
+    "to": "/"
+  },
+  {
+    "from": "/blog/break-even-roas-formula",
+    "to": "/"
+  },
+  {
+    "from": "/blog/good-roas-by-industry",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-product-returns-destroy-your-real-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-profit-margins-should-change-your-roas-goals",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-seasonal-products-should-adjust-their-roas-targets",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-shipping-costs-affect-your-breakeven-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-calculate-roas-for-a-servicebased-business",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-calculate-roas-when-you-sell-multiple-products",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-explain-roas-to-a-client-who-doesnt-understand-it",
+    "to": "/guides/airbnb-owner-statement"
+  },
+  {
+    "from": "/blog/how-to-improve-roas-on-a-tight-budget",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-present-roas-results-to-nonmarketing-stakeholders",
+    "to": "/guides/airbnb-owner-statement"
+  },
+  {
+    "from": "/blog/how-to-set-roas-goals-for-a-new-product-launch",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-track-roas-without-thirdparty-cookies",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-use-breakeven-roas-to-set-your-ad-budget",
+    "to": "/"
+  },
+  {
+    "from": "/blog/how-to-use-roas-to-decide-when-to-kill-a-campaign",
+    "to": "/"
+  },
+  {
+    "from": "/blog/mer-vs-roas-which-number-should-you-actually-trust",
+    "to": "/"
+  },
+  {
+    "from": "/blog/poas-the-metric-that-matters-more-than-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-benchmarks-for-small-business-owners-in-2026",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-for-amazon-sellers-how-it-differs-from-dtc",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-for-coaches-and-course-creators-what-to-target",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-for-dropshipping-what-numbers-actually-work",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-for-local-service-businesses-is-it-even-useful",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-for-subscription-boxes-what-to-expect",
+    "to": "/"
+  },
+  {
+    "from": "/blog/roas-vs-roi",
+    "to": "/"
+  },
+  {
+    "from": "/blog/the-difference-between-blended-roas-and-campaign-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/the-ios-tracking-problem-why-your-attribution-is-probably-wrong",
+    "to": "/"
+  },
+  {
+    "from": "/blog/the-relationship-between-roas-and-customer-acquisition-cost",
+    "to": "/"
+  },
+  {
+    "from": "/blog/what-happens-to-roas-during-a-sale-or-promotion",
+    "to": "/"
+  },
+  {
+    "from": "/blog/what-is-a-good-roas-for-a-firsttime-advertiser",
+    "to": "/"
+  },
+  {
+    "from": "/blog/what-is-minimum-roas-and-how-do-you-calculate-it",
+    "to": "/"
+  },
+  {
+    "from": "/blog/what-is-roas",
+    "to": "/"
+  },
+  {
+    "from": "/blog/what-roas-should-you-target-for-retargeting-campaigns",
+    "to": "/"
+  },
+  {
+    "from": "/blog/what-to-do-when-your-roas-is-good-but-sales-are-flat",
+    "to": "/"
+  },
+  {
+    "from": "/blog/why-low-roas-doesnt-always-mean-a-bad-campaign",
+    "to": "/"
+  },
+  {
+    "from": "/blog/why-roas-alone-wont-tell-you-if-your-business-is-profitable",
+    "to": "/"
+  },
+  {
+    "from": "/blog/why-scaling-a-good-roas-campaign-can-still-lose-you-money",
+    "to": "/"
+  },
+  {
+    "from": "/blog/why-your-facebook-roas-and-google-roas-never-match",
+    "to": "/"
+  },
+  {
+    "from": "/blog/why-your-platform-roas-and-your-bank-account-dont-match",
+    "to": "/"
+  },
+  {
+    "from": "/blog/why-your-roas-drops-when-you-scale-ad-spend",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/amazon-fba",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/dropshipping",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/ecommerce",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/lead-generation",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/local-services",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/saas",
+    "to": "/"
+  },
+  {
+    "from": "/benchmarks/subscription-boxes",
+    "to": "/"
+  },
+  {
+    "from": "/what-is-roas",
+    "to": "/"
+  },
+  {
+    "from": "/break-even-roas-formula",
+    "to": "/"
+  }
+]

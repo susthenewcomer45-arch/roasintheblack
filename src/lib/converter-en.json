@@ -1,0 +1,20 @@
+{
+  "title": "ROAS",
+  "subtitle": "Rental Owner Accounting Statements",
+  "tagline": "Turn your Airbnb earnings CSV into one row per reservation, a monthly summary for each listing, and a printable owner statement.",
+  "langLabel": "Language",
+  "privacyBadge": "Your data stays in your browser",
+  "privacy": "Nothing you load here is uploaded, sent or saved on a server. Your own browser reads the file, so guest data never leaves your computer. Once the page has loaded, it works even with the internet turned off.",
+  "howTitle": "Where do I get the file?",
+  "howBody": "In Airbnb, go to Today, then Menu, then Earnings. Open Paid (or Upcoming), filter the dates and listings you want, then click Export CSV. Airbnb can change its menus, so if you cannot find it, search the Airbnb help center for how to export your earnings to a spreadsheet.",
+  "dropTitle": "Drop your Airbnb CSV files here",
+  "dropOr": "or",
+  "choose": "Choose files",
+  "sampleTitle": "No file handy? Try it with fake sample data:",
+  "sampleEn": "US format sample",
+  "sampleEs": "Sample with semicolons and decimal commas",
+  "sampleLegacy": "Old reservations report sample",
+  "clear": "Clear everything",
+  "filesRead": "Files read",
+  "footer": "This tool is independent. It is not made by or connected to Airbnb. Airbnb is a trademark of its owner. It is not tax or legal advice."
+}

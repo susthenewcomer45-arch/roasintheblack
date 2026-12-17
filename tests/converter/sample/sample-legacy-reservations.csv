@@ -1,0 +1,4 @@
+Confirmation Code,Status,Guest name,Contact,# of adults,# of children,# of infants,Start Date,End Date,# of nights,Booked,Listing,Earnings
+HQ1A2B3C4D,Confirmed,Jordan Blake,(555) 010-0101,2,1,0,2026-10-03,2026-10-07,4,2026-08-15,Sunset Casita,$845.00
+HQ5E6F7G8H,Confirmed,Maria Delgado,(555) 010-0102,2,0,0,2026-10-10,2026-10-12,2,2026-09-02,Downtown Loft,$346.45
+HQ9J1K2L3M,Canceled by guest,Chen Wei,(555) 010-0103,1,0,0,2026-10-20,2026-10-23,3,2026-09-20,Sunset Casita,$0.00

@@ -1,18 +1,18 @@
-# ROASintheBlack.com
+# ROAS (Rental Owner Accounting Statements)
 
-> Free break-even ROAS calculator plus a blog on Google, Meta, and TikTok ad ROAS, MER, and break-even formulas for ecommerce marketers.
+> Free browser tool at roasintheblack.com that turns an Airbnb earnings CSV into one row per reservation, a monthly summary for each listing, and a printable owner statement. Files are read in the browser and never uploaded. Interface in English, Spanish, Portuguese, Italian and Greek. Independent, not connected to Airbnb, not tax advice.
 
-## What This Site Does
-Provides a free break-even ROAS calculator: enter cost of goods, fulfillment costs, and other variable costs to instantly see the minimum ROAS needed to stay profitable. The blog covers ROAS benchmarks and formulas across Google Ads, Meta Ads, and TikTok Ads, MER (Marketing Efficiency Ratio), and break-even math for ecommerce, lead gen, SaaS, and local businesses.
+## Who it is for
+- Airbnb hosts who lost the reservations spreadsheet export in 2026 and need a report per booking
+- Co-hosts and property managers who send owners monthly statements
+- Bookkeepers who receive Airbnb files from clients
 
-## Audience
-Ecommerce operators and media buyers who need to know the exact ROAS at which their ad spend turns profitable.
-
-## Key Pages
-- Homepage / Calculator: https://roasintheblack.com
-- Blog: https://roasintheblack.com/blog
-- What is ROAS?: https://roasintheblack.com/what-is-roas
-- Break-Even ROAS Formula: https://roasintheblack.com/break-even-roas-formula
+## Key pages
+- Converter: https://roasintheblack.com
+- Guide, reservations export missing: https://roasintheblack.com/guides/airbnb-reservations-csv-missing
+- Guide, download the earnings CSV: https://roasintheblack.com/guides/download-airbnb-earnings-csv
+- Guide, owner statements: https://roasintheblack.com/guides/airbnb-owner-statement
+- FAQ: https://roasintheblack.com/faq
+- Articles: https://roasintheblack.com/blog
 - About: https://roasintheblack.com/about
-- Contact: https://roasintheblack.com/contact
 - Privacy Policy: https://roasintheblack.com/privacy-policy

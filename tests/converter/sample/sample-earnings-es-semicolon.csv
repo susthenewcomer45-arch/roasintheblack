@@ -1,0 +1,6 @@
+﻿Fecha;Tipo;Código de confirmación;Fecha de inicio;Fecha de finalización;Noches;Huésped;Anuncio;Detalles;Divisa;Importe;Pagado;Tarifa de servicio;Tarifa de limpieza;Ingresos brutos;Impuestos de ocupación
+04/11/2026;Reserva;HZ1A2B3C4D;03/11/2026;07/11/2026;4;Lucía Ferrer;Apartamento Plaza;;EUR;"743,60";;"136,40";"60,00";"880,00";"88,00"
+05/11/2026;Pago;;;;;;;Transferencia a cuenta terminada en 7788;EUR;;"743,60";;;;
+19/11/2026;Reserva;HZ5E6F7G8H;18/11/2026;21/11/2026;3;Marco Rossi;Apartamento Plaza;;EUR;"1043,15";;"191,35";"60,00";"1234,50";"123,45"
+20/11/2026;Pago;;;;;;;Transferencia a cuenta terminada en 7788;EUR;;"1043,15";;;;
+26/11/2026;Reserva;HZ9J1K2L3M;25/11/2026;28/11/2026;3;Inês Duarte;Estudio Mar;;EUR;"760,50";;"139,50";"40,00";"900,00";"90,00"
